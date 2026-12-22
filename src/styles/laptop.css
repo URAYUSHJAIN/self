@@ -604,6 +604,8 @@
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
   overflow: hidden;
+  /* A dark screen: browsers keep native controls, autofill and scrollbars dark. */
+  color-scheme: dark;
   color: #f3e7d4;
   font: 2.75cqw/1.35 var(--sans);
   background:
@@ -780,7 +782,10 @@
   min-width: 0;
   padding: 0;
   border: 0;
-  background: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  color: #f3e7d4;
   font: inherit;
   font-size: 0.86em;
   caret-color: #e8b878;
@@ -789,7 +794,21 @@
   outline: none;
 }
 .lt-field input::placeholder {
-  color: rgba(243, 231, 212, 0.45);
+  color: rgba(243, 231, 212, 0.55);
+  opacity: 1;
+}
+.lt-field input::selection {
+  background: rgba(232, 184, 120, 0.4);
+  color: #fff8ec;
+}
+/* Browser autofill would otherwise paint the field white or pale yellow. */
+.lt-field input:-webkit-autofill,
+.lt-field input:-webkit-autofill:hover,
+.lt-field input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #f3e7d4;
+  -webkit-box-shadow: 0 0 0 100px #1d140c inset;
+  box-shadow: 0 0 0 100px #1d140c inset;
+  transition: background-color 9999s;
 }
 .lt-results {
   list-style: none;

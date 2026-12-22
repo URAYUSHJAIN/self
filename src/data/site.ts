@@ -69,13 +69,13 @@ function canonicalOrigin(): string | null {
 const previewDeploy = !!process.env.VERCEL_ENV && process.env.VERCEL_ENV !== 'production';
 
 export const site = {
-  title: 'Ayush Jain — The Shelf',
-  description: 'A personal archive by Ayush Jain: software projects, invention applications, experience and writing.',
+  title: 'Ayush Jain — SDE & Full-Stack Developer | The Shelf',
+  description: 'Ayush Jain is a software development engineer (SDE) and full-stack developer from Ghaziabad, India, and a named inventor on Indian patent applications. Explore his projects, patents, experience and writing.',
   email: copy.publicEmail,
   // D-23 default: current live URL of the earlier portfolio.
   originalPortfolio: identity.originalPortfolio ?? 'https://www.urayushjain.tech',
-  // D-24: no public résumé file is approved yet.
-  resumeUrl: null as string | null,
+  // D-24: the owner publishes the résumé on the original portfolio; link there.
+  resumeUrl: 'https://www.urayushjain.tech/resume' as string | null,
   // D-12: owner-supplied "Currently Building" items. Null keeps the note on
   // verified featured projects instead of invented work-in-progress.
   currentlyBuilding: null as string[] | null,

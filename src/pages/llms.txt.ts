@@ -6,7 +6,7 @@ import { DRAWERS, SURFACE_TITLES, articles, copy, education, experience, patents
 // records as the pages, lists public pages only, and gives no ranking advice.
 export const GET: APIRoute = () => {
   const url = (path: string) => (site.origin ? new URL(path, site.origin).href : path);
-  const NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X' };
+  const NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X', medium: 'Medium', npm: 'npm' };
   const out: string[] = ['# Ayush Jain — The Shelf', '', `> ${copy.statement}`, ''];
   out.push('The Shelf is the personal portfolio of Ayush Jain. Every drawer and project has its own page; the facts below are generated from the same records those pages show.', '');
 

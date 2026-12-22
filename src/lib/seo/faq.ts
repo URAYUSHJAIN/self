@@ -74,7 +74,7 @@ export function faq(): Faq[] {
       answer:
         `Ayush Jain is a named inventor on ${patents.length} Indian patent ${patents.length === 1 ? 'application' : 'applications'} listed on this site` +
         (applicants.length ? `; the applicant is ${list(applicants)}` : '') +
-        `. ${published === patents.length ? 'Each' : `${published} of them`} is recorded as a published application. ` +
+        `. ${published === patents.length ? 'Each is recorded as a published application' : `${published} of them are recorded as published applications and the rest as filed applications`}. ` +
         'Current legal status has not been verified, and no application is presented as a grant.',
       href: '/patents/',
       linkLabel: 'Patent application records',

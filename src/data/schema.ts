@@ -62,7 +62,7 @@ const patent = z.strictObject({
   officialSearchUrl: https.optional(),
   office: text.optional(),
   applicants: z.array(text).optional(),
-  status: z.enum(['application-published', 'unverified']),
+  status: z.enum(['application-published', 'application-filed', 'unverified']),
   grantClaim: z.literal(false),
   officialTitle: text.nullable().optional(),
   applicationNumber: z.string().regex(/^\d{12}$/).nullable().optional(),
@@ -139,7 +139,7 @@ const article = z.strictObject({
   summary: text,
 });
 
-const social = z.strictObject({ ...base, platform: z.enum(['github', 'linkedin', 'x']), url: https, handle: text });
+const social = z.strictObject({ ...base, platform: z.enum(['github', 'linkedin', 'x', 'medium', 'npm']), url: https, handle: text });
 
 export const RecordsSchema = z.strictObject({
   identity: z.strictObject({

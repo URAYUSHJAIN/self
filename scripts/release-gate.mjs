@@ -24,7 +24,7 @@ export function gate(records, allow, env) {
       continue;
     }
     if (!APPROVED.has(r.visibility)) errors.push(`${id} is ${r.visibility}; release needs public-approved or public-source-verified.`);
-    if (r.collection === 'patents' && r.status !== 'application-published') {
+    if (r.collection === 'patents' && !['application-published', 'application-filed'].includes(r.status)) {
       errors.push(`${id}: unresolved patent claim cannot be released.`);
     }
     if (r.collection === 'patents' && r.grantClaim) errors.push(`${id}: grant claims are forbidden.`);
@@ -46,7 +46,7 @@ function selftest(records) {
     projects: [someProject, ...records.projects.slice(1)],
     identity: { ...records.identity, portrait: unreviewed(records.identity.portrait) },
   };
-  const unresolvedPatent = records.patents.find((p) => p.status !== 'application-published');
+  const unresolvedPatent = records.patents.find((p) => p.status === 'unverified');
   const cases = [
     ['review mode env', fixture, { records: [] }, { SHELF_PREVIEW: '1' }],
     ['unapproved record', fixture, { records: [someProject.id] }, {}],

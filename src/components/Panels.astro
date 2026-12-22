@@ -60,7 +60,7 @@ const toolSkills = skills.filter((s) => s.category !== 'language');
 
 const blogPosts = articles.filter((a) => a.category === 'articles' && a.canonicalUrl);
 const walkthroughs = projects.filter((p) => p.videos.length > 0);
-const SOCIAL_NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X' };
+const SOCIAL_NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X', medium: 'Medium', npm: 'npm' };
 
 // About: the profile is assembled from the same records as the drawers, so it
 // cannot drift from them (ai-optimization.md §4).
@@ -331,8 +331,8 @@ const questions = active === 'about' ? faq() : [];
                     <span class="file__title">{p.title}</span>
                     <span class="file__sub">{p.applicationNumber ? `Application No. ${p.applicationNumber}` : 'Official record pending'}</span>
                   </span>
-                  <span class:list={['pill', p.status === 'application-published' ? 'pill--ok' : 'pill--muted']}>
-                    {p.status === 'application-published' ? 'Application published' : 'Status not verified'}
+                  <span class:list={['pill', p.status === 'unverified' ? 'pill--muted' : 'pill--ok']}>
+                    {p.status === 'application-published' ? 'Application published' : p.status === 'application-filed' ? 'Application filed' : 'Status not verified'}
                   </span>
                 </summary>
                 <div class="file__body">

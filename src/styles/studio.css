@@ -1084,13 +1084,13 @@ body {
     white-space: nowrap;
   }
   .intro {
-    margin-top: calc(14 * var(--u));
-    font: 400 calc(13.5 * var(--u)) / 1.5 var(--sans);
+    margin-top: calc(10 * var(--u));
+    font: 400 calc(13.5 * var(--u)) / 1.45 var(--sans);
     color: #4a321f;
   }
   .chips {
-    margin-top: calc(18 * var(--u));
-    gap: calc(9 * var(--u)) calc(10 * var(--u));
+    margin-top: calc(13 * var(--u));
+    gap: calc(8 * var(--u)) calc(10 * var(--u));
   }
   .chip {
     height: calc(32 * var(--u));
@@ -1118,9 +1118,9 @@ body {
       inset 0 calc(1 * var(--u)) 0 #fffdf6;
   }
   .contact-cta {
-    min-height: calc(64 * var(--u));
-    margin-top: calc(18 * var(--u));
-    padding: calc(8 * var(--u)) calc(14 * var(--u)) calc(8 * var(--u)) calc(10 * var(--u));
+    min-height: calc(58 * var(--u));
+    margin-top: calc(13 * var(--u));
+    padding: calc(7 * var(--u)) calc(14 * var(--u)) calc(7 * var(--u)) calc(10 * var(--u));
     gap: calc(12 * var(--u));
     border: calc(1 * var(--u)) solid #cba678;
     border-radius: calc(16 * var(--u));
@@ -1167,15 +1167,16 @@ body {
   .contact-cta:focus-visible .contact-cta__arrow {
     transform: translateX(calc(5 * var(--u)));
   }
+  /* Three profiles, centred under the contact card and kept above the desk edge. */
   .profile-links {
-    justify-content: flex-start;
-    padding-left: calc(42 * var(--u));
+    justify-content: center;
+    padding-left: 0;
     gap: calc(16 * var(--u));
-    margin-top: calc(20 * var(--u));
+    margin-top: calc(12 * var(--u));
   }
   .profile-link {
-    width: calc(40 * var(--u));
-    height: calc(40 * var(--u));
+    width: calc(38 * var(--u));
+    height: calc(38 * var(--u));
     border: calc(1 * var(--u)) solid #d2b086;
     background: linear-gradient(#fffaf0, #f5e3c6);
     box-shadow: 0 calc(4 * var(--u)) calc(8 * var(--u)) rgba(92, 46, 12, 0.26);

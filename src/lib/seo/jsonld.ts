@@ -24,7 +24,9 @@ function person(full: boolean): Node {
     alternateName: 'urayushjain',
     url: abs('/'),
     description: copy.statement,
-    sameAs: social.map((s) => s.url),
+    // The earlier portfolio is the same person's site: linking it helps search
+    // and answer engines merge both into one entity.
+    sameAs: [...social.map((s) => s.url), ...(site.originalPortfolio ? [site.originalPortfolio] : [])],
   };
   if (portrait) node.image = abs(portrait.src);
   if (!full) return node;

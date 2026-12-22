@@ -28,10 +28,13 @@ const wallSides = [
   vine([1566, -20], [1626, 60], [1706, 40], 7, 36, 55, 0.25),
 ];
 const wallVines = [...wallCorners, ...wallSides];
-const SOCIAL_ICON: Record<string, string> = { github: 'github', linkedin: 'linkedin', x: 'x' };
-const SOCIAL_NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X' };
-const profiles = social.map((s) => ({ href: s.url, icon: SOCIAL_ICON[s.platform] ?? 'external', label: `${SOCIAL_NAME[s.platform] ?? s.platform} (opens in a new tab)` }));
-const intro = 'I build web applications, AI-assisted tools, and turn ideas into useful products. Currently studying Computer Science at ABES Engineering College.';
+const SOCIAL_ICON: Record<string, string> = { github: 'github', linkedin: 'linkedin', x: 'x', medium: 'medium', npm: 'npm' };
+const SOCIAL_NAME: Record<string, string> = { github: 'GitHub', linkedin: 'LinkedIn', x: 'X', medium: 'Medium', npm: 'npm' };
+// The hero row keeps the three main profiles so it fits above the desk;
+// Medium and npm stay in the contact page and the structured data.
+const HERO_PLATFORMS = new Set(['github', 'linkedin', 'x']);
+const profiles = social.filter((s) => HERO_PLATFORMS.has(s.platform)).map((s) => ({ href: s.url, icon: SOCIAL_ICON[s.platform] ?? 'external', label: `${SOCIAL_NAME[s.platform] ?? s.platform} (opens in a new tab)` }));
+const intro = 'I build scalable full-stack web applications with React, Next.js and Node.js. Final-year Computer Science student at ABES Engineering College.';
 ---
 <div class="stage" data-scene>
   <svg class="defs" aria-hidden="true" focusable="false">
@@ -84,7 +87,7 @@ const intro = 'I build web applications, AI-assisted tools, and turn ideas into 
     </h1>
     <p class="byline">A personal archive by <strong>Ayush Jain.</strong></p>
     <hr class="rule" />
-    <p class="role">Developer · Inventor · Product Builder</p>
+    <p class="role">SDE · Full-Stack Developer · Inventor</p>
     <p class="intro">{intro}</p>
     {chips.length > 0 && (
       <ul class="chips" role="list" aria-label="Focus areas">

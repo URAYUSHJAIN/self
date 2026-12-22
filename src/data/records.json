@@ -3,9 +3,9 @@
   "copy": {
    "wordmark": "THE SHELF.",
    "byline": "A personal archive by Ayush Jain.",
-   "role": "Full-stack developer",
-   "statement": "Ayush Jain builds full-stack web applications and AI-assisted tools.",
-   "intro": "I’m Ayush Jain. I build web applications and AI-assisted tools, and study Computer Science at ABES Engineering College. Open a drawer to explore the work, the ideas behind it, and what I’ve learned along the way.",
+   "role": "Software development engineer (full-stack)",
+   "statement": "Ayush Jain is a software development engineer who builds full-stack web applications.",
+   "intro": "I’m Ayush Jain. I build scalable full-stack web applications as a software development engineer, and study Computer Science at ABES Engineering College. Open a drawer to explore the work, the ideas behind it, and what I’ve learned along the way.",
    "about": "I’m a Computer Science student who learns by building. My projects range from small browser tools to retrieval systems, Web3 interfaces, and data dashboards. I’m interested in how a system works beyond its first screen: how information moves, how a decision is explained, and what happens when something fails.",
    "shelfHint": "Select a drawer to explore.",
    "photoAlt": "Portrait of Ayush Jain.",
@@ -46,7 +46,8 @@
    "training-badge": "Training badge",
    "statement-of-achievement": "Statement of achievement",
    "participation": "Participation",
-   "badge": "Badge"
+   "badge": "Badge",
+   "application-filed": "Application filed"
   },
   "originalPortfolio": "https://www.urayushjain.tech"
  },
@@ -2509,35 +2510,69 @@
   {
    "id": "pat-0006",
    "slug": "promptly",
-   "visibility": "needs-owner-review",
-   "summary": "A source-documented application concerning version management for AI prompts.",
-   "body": "Local records identify Promptly as prompt-versioning work. The exact registered title, publication date, and current legal status require an official record. The associated public-profile announcement and the newer interface repository do not establish grant status.",
+   "visibility": "public-approved",
+   "summary": "An application concerning version management for AI prompts, delivered as a SaaS product.",
+   "body": "Promptly is a prompt-versioning SaaS concept: storing, comparing and managing revisions of AI prompts. The application is filed; publication details are not listed here, and no grant is claimed.",
    "officialSearchUrl": "https://iprsearch.ipindia.gov.in/PublicSearch/",
    "title": "Promptly: Prompt Versioning SaaS",
-   "status": "unverified",
-   "grantClaim": false
+   "status": "application-filed",
+   "grantClaim": false,
+   "office": "Indian Patent Office",
+   "applicationNumber": "202611055011",
+   "statusCopy": "Application filed (Application No. 202611055011, confirmed by the owner). Publication details are not yet listed. Current legal status has not been verified.",
+   "role": "Named inventor"
   },
   {
    "id": "pat-0007",
    "slug": "digilocker-admission",
-   "visibility": "needs-owner-review",
-   "summary": "A source-documented application concerning document verification during admissions.",
-   "body": "The title concerns a DigiLocker-based admission and verification workflow. Two local sources disagree on the application number. A public-profile announcement supports the number ending 2743, but an official record is still needed before the disputed identifier is published.",
+   "visibility": "public-approved",
+   "summary": "An application concerning AI-assisted, DigiLocker-based document verification during admissions.",
+   "body": "The application describes an admission workflow that verifies applicant documents through DigiLocker instead of physical paperwork. It is an application-level proposal; no deployed implementation or grant is claimed.",
    "officialSearchUrl": "https://iprsearch.ipindia.gov.in/PublicSearch/",
    "title": "AI-Powered DigiLocker-Based Documentless Admission & Verification System",
-   "status": "unverified",
-   "grantClaim": false
+   "status": "application-published",
+   "grantClaim": false,
+   "office": "Indian Patent Office",
+   "officialTitle": "AI-POWERED DIGILOCKER BASED DOCUMENTLESS ADMISSION & VERIFICATION SYSTEM",
+   "applicationNumber": "202611022743",
+   "publicationDate": "2026-05-01",
+   "journalIssue": "18/2026",
+   "statusCopy": "Application publication recorded on 2026-05-01 (journal issue 18/2026). Current legal status has not been verified.",
+   "role": "Named inventor"
   },
   {
    "id": "pat-0008",
    "slug": "attendance-verification",
-   "visibility": "needs-owner-review",
-   "summary": "A source-documented application concerning proof-based attendance verification.",
-   "body": "The available title describes an attendance-verification system. The owner’s summary and public profile associate it with a 2026 publication, but no official publication record was accessible during this review. No deployed implementation or grant is claimed.",
+   "visibility": "public-approved",
+   "summary": "An application concerning proof-based, automated attendance verification.",
+   "body": "The application describes a system that verifies attendance from submitted proof rather than manual roll calls. It is an application-level proposal; no deployed implementation or grant is claimed.",
    "officialSearchUrl": "https://iprsearch.ipindia.gov.in/PublicSearch/",
    "title": "Proof-Based Automated Attendance Verification System",
-   "status": "unverified",
-   "grantClaim": false
+   "status": "application-published",
+   "grantClaim": false,
+   "office": "Indian Patent Office",
+   "officialTitle": "PROOF BASED AUTOMATED ATTENDANCE VERIFICATION SYSTEM",
+   "applicationNumber": "202611022753",
+   "publicationDate": "2026-05-01",
+   "journalIssue": "18/2026",
+   "statusCopy": "Application publication recorded on 2026-05-01 (journal issue 18/2026). Current legal status has not been verified.",
+   "role": "Named inventor"
+  },
+  {
+   "id": "pat-0009",
+   "slug": "behavioural-fingerprinting-market-anomaly",
+   "visibility": "public-approved",
+   "summary": "An application concerning adaptive behavioural fingerprinting to detect anomalies in financial-market activity.",
+   "body": "The application proposes building adaptive behavioural profiles (\"fingerprints\") of market activity and flagging deviations from them as potential anomalies. It is an application-level proposal; no deployed system, measured detection performance or grant is claimed.",
+   "officialSearchUrl": "https://iprsearch.ipindia.gov.in/PublicSearch/",
+   "office": "Indian Patent Office",
+   "title": "Adaptive Behavioural Fingerprinting for Financial Market Anomaly Detection",
+   "status": "application-published",
+   "grantClaim": false,
+   "applicationNumber": "202611136513",
+   "publicationDate": "2026-12-18",
+   "statusCopy": "Application publication recorded on 2026-12-18 (date confirmed by the owner). Current legal status has not been verified.",
+   "role": "Named inventor"
   }
  ],
  "experience": [
@@ -2545,14 +2580,21 @@
    "id": "exp-0001",
    "slug": "districtd",
    "visibility": "public-approved",
-   "organization": "DistrictD",
-   "role": "Software Developer Trainee",
+   "organization": "DistrictD (Utopian Dreams Pvt. Ltd.)",
+   "role": "Software Developer Intern (Trainee)",
    "type": "trainee-programme",
    "programme": "Trainee programme",
-   "summary": "Software-development trainee work focused on application maintenance and debugging.",
-   "body": "Contributed to software maintenance, defect investigation, and validation of fixes. Employer systems, client identities, and internal implementation details are withheld.",
-   "datesWithheld": true,
-   "section": "work"
+   "summary": "Debugging and resolving production issues on wealth-management platforms used by institutional financial advisers, with full-stack development across Node.js, Express.js, EJS, PostgreSQL and React.js.",
+   "body": "Noida. Traces and resolves defects across backend logic, UI flows and PostgreSQL queries in live institutional-client codebases, validates fixes across affected modules and workflows, and improves platform reliability through production debugging.",
+   "section": "work",
+   "technologies": [
+    "Node.js",
+    "Express.js",
+    "EJS",
+    "PostgreSQL",
+    "React.js"
+   ],
+   "startDate": "2026-06"
   },
   {
    "id": "exp-0002",
@@ -2561,22 +2603,28 @@
    "organization": "Joyfullminds",
    "role": "Software Development Intern",
    "type": "internship",
-   "summary": "Software-development internship involving feature work, debugging, and team delivery.",
-   "body": "Contributed to feature implementation and debugging with a software-development team. End date, organization spelling, and work mode remain under review; no unsupported outcomes are stated.",
-   "datesWithheld": true,
-   "section": "work"
+   "summary": "Contributed to software development initiatives across feature implementation, debugging and collaborative delivery in a fast-paced team environment.",
+   "body": "Hybrid. Developed and maintained product features, debugged and resolved implementation issues, collaborated with cross-functional teams, and supported iterative product improvements.",
+   "section": "work",
+   "startDate": "2026-04",
+   "endDate": "2026-06"
   },
   {
    "id": "exp-0003",
    "slug": "singari-global",
    "visibility": "public-approved",
-   "organization": "Singari Global Holding Pvt. Ltd.",
+   "organization": "Singari Global",
    "role": "Software Engineer Intern",
    "type": "internship",
-   "summary": "A completed one-month software-engineering internship, supported by an experience letter.",
-   "body": "The experience letter records a one-month internship as Software Engineer Intern. The earlier portfolio describes React and Tailwind interface work and debugging; these task details remain source-documented, without measured performance claims.",
-   "datesWithheld": true,
-   "section": "work"
+   "summary": "Built and debugged frontend features using React.js and Tailwind CSS. Fixed production bugs, improved UI performance, and shipped reusable components with a cross-functional team.",
+   "body": "Remote, with Singari Global Holding Pvt. Ltd. Built reusable React components, fixed production bugs and UI issues, improved frontend performance, and collaborated with design and engineering.",
+   "section": "work",
+   "technologies": [
+    "React.js",
+    "Tailwind CSS"
+   ],
+   "startDate": "2026-02",
+   "endDate": "2026-03"
   },
   {
    "id": "exp-0004",
@@ -2585,10 +2633,11 @@
    "organization": "GDG ABESEC",
    "role": "Co-organizer",
    "type": "leadership",
-   "summary": "Community work supporting technical events, sponsorship coordination, and student engagement.",
-   "body": "Helped organize technical events and coordinate community activities. Dates, exact chapter label, and end status remain under review. Membership totals and team-size figures are omitted because sources disagree.",
-   "datesWithheld": true,
-   "section": "leadership"
+   "summary": "Led event management and community engagement for the Google Developer Groups chapter at ABES Engineering College.",
+   "body": "On-site. Organized technical workshops, coordinated sponsorships, and supported team leadership development and community engagement.",
+   "section": "leadership",
+   "startDate": "2024-09",
+   "endDate": "2026-08"
   },
   {
    "id": "exp-0005",
@@ -2677,7 +2726,9 @@
    "program": "Class XII",
    "discipline": "Physics, Chemistry and Mathematics",
    "endYear": 2022,
-   "summary": "Senior-secondary studies in Physics, Chemistry and Mathematics at SJS Public School. The source education timeline ends in 2022."
+   "summary": "Class XII (Physics, Chemistry and Mathematics) at SJS Public School, Raebareli, Uttar Pradesh, 2010–2022.",
+   "startYear": 2010,
+   "institutionUrl": "https://www.sjspublicschool.com/"
   }
  ],
  "achievements": [
@@ -2896,7 +2947,8 @@
    "issuer": "Cyfrin Updraft",
    "platform": "Cyfrin Updraft",
    "kind": "badge",
-   "summary": "Blockchain Basics coursework listed in the source portfolio."
+   "summary": "Blockchain Basics coursework listed in the source portfolio.",
+   "verifyUrl": "https://updraft.cyfrin.io/courses/blockchain-basics/final/proficiency-exam"
   }
  ],
  "skills": [
@@ -3636,6 +3688,22 @@
    "visibility": "public-approved",
    "platform": "x",
    "url": "https://x.com/urayushjain",
+   "handle": "urayushjain"
+  },
+  {
+   "id": "soc-0004",
+   "slug": "medium",
+   "visibility": "public-approved",
+   "platform": "medium",
+   "url": "https://medium.com/@urayushjain",
+   "handle": "urayushjain"
+  },
+  {
+   "id": "soc-0005",
+   "slug": "npm",
+   "visibility": "public-approved",
+   "platform": "npm",
+   "url": "https://www.npmjs.com/~urayushjain",
    "handle": "urayushjain"
   }
  ]

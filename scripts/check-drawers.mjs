@@ -2,7 +2,17 @@ import assert from 'node:assert/strict';
 import { pathToFileURL } from 'node:url';
 // Run against npm run dev. Reuse an installed Puppeteer/Chromium; this adds no
 // project dependency. Set SHELF_PUPPETEER_MODULE and SHELF_CHROME to local paths.
-const { default: puppeteer } = await import(process.env.SHELF_PUPPETEER_MODULE ? pathToFileURL(process.env.SHELF_PUPPETEER_MODULE).href : 'puppeteer-core');
+let puppeteer;
+try {
+  ({ default: puppeteer } = await import(process.env.SHELF_PUPPETEER_MODULE ? pathToFileURL(process.env.SHELF_PUPPETEER_MODULE).href : 'puppeteer-core'));
+} catch {
+  console.error('check-drawers needs Puppeteer, which is not a project dependency. Set SHELF_PUPPETEER_MODULE to an installed puppeteer-core entry file and SHELF_CHROME to a Chrome executable, then run it against `npm run dev`.');
+  process.exit(2);
+}
+if (!process.env.SHELF_CHROME) {
+  console.error('Set SHELF_CHROME to a Chrome or Chromium executable path.');
+  process.exit(2);
+}
 const browser = await puppeteer.launch({executablePath:process.env.SHELF_CHROME,headless:true});
 const page = await browser.newPage();
 const errors = [];

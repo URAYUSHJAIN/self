@@ -10,10 +10,10 @@ export function getStaticPaths() {
 const surface = Astro.params.surface as SurfaceId;
 // One factual sentence per page; no counts (seo-optimization.md §5.2).
 const DESCRIPTIONS: Record<SurfaceId, string> = {
-  about: 'About Ayush Jain: a Computer Science student at ABES Engineering College who builds full-stack web applications and AI-assisted tools.',
-  projects: 'Software projects by Ayush Jain: AI and data tools, full-stack web applications, Web3 interfaces, healthcare prototypes and early work.',
+  about: 'About Ayush Jain: a software development engineer (SDE) and full-stack developer from Ghaziabad, India, and a final-year Computer Science student at ABES Engineering College.',
+  projects: 'Software projects by Ayush Jain: full-stack web applications, backend APIs, Web3 interfaces, healthcare prototypes, data tools and early work.',
   patents: 'Indian patent application records on which Ayush Jain is a named inventor, with application numbers, dates and documented status.',
-  experience: 'Software-development internships, a trainee programme and student leadership roles held by Ayush Jain.',
+  experience: 'Software-development internships, a software developer traineeship and student leadership roles held by Ayush Jain, full-stack developer.',
   education: 'The education and study timeline of Ayush Jain, including B.Tech in Computer Science at ABES Engineering College.',
   achievements: 'Hackathon results and open-source activity recorded for Ayush Jain, each with its source.',
   toolbox: 'The languages, frameworks and tools Ayush Jain has used, each linked to the projects that use it.',
@@ -22,7 +22,7 @@ const DESCRIPTIONS: Record<SurfaceId, string> = {
   laptop: 'The desk laptop: search The Shelf and open the original portfolio of Ayush Jain.',
   contact: 'Write to Ayush Jain: prepare a message in your own email app from the desk notebook.',
 };
-const TITLES: Partial<Record<SurfaceId, string>> = { about: 'About Ayush Jain' };
+const TITLES: Partial<Record<SurfaceId, string>> = { about: 'About Ayush Jain — SDE & Full-Stack Developer' };
 const description = DESCRIPTIONS[surface];
 ---
 <Shelf
